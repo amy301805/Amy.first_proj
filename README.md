@@ -1,4 +1,4 @@
-# Amy.first_proj
+ls# Amy.first_proj
 Resistor color code calculator
 <br>
-Author - Amy Sejal Tirkey
+Author - Amy (NITW)
